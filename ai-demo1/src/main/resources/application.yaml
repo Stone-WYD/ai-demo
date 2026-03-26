@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ai-demo1
+  ai:
+    zhipuai:
+      api-key: ${ZHIPU_API_KEY}
+      chat:
+        options:
+          model: GLM-4-Flash
